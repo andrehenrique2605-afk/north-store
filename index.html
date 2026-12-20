@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#090a0c" />
+    <title>NØRTH — Future Essentials</title>
+    <meta name="description" content="Objetos e tecnologia para o cotidiano do futuro." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%23111214'/%3E%3Cpath d='M16 5l9 5v12l-9 5-9-5V10l9-5zm0 6l-4 2v6l4 2 4-2v-6l-4-2z' fill='%23d8ff38'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise"></div>
+    <header class="header">
+      <a class="brand" href="#" aria-label="NØRTH início">
+        <svg viewBox="0 0 38 38" aria-hidden="true"><path d="M19 2l15 8.5v17L19 36 4 27.5v-17L19 2zm0 6l-9 5.2v11.6l9 5.2 9-5.2V13.2L19 8zm0 5.5l4 2.3v6.4l-4 2.3-4-2.3v-6.4l4-2.3z"/></svg>
+        <span>NØRTH</span>
+      </a>
+      <nav class="nav" aria-label="Navegação principal">
+        <a class="active" href="#catalog">Loja</a>
+        <a href="#manifesto">Sobre</a>
+        <a href="#journal">Journal</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn search-toggle" aria-label="Buscar">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></svg>
+        </button>
+        <button class="cart-button" aria-label="Abrir carrinho">
+          <span>Carrinho</span><b id="cartCount">0</b>
+        </button>
+      </div>
+    </header>
+
+    <div class="search-panel" id="searchPanel">
+      <div class="search-inner">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></svg>
+        <input id="searchInput" type="search" placeholder="Buscar objetos..." autocomplete="off" />
+        <button class="search-close" aria-label="Fechar busca">ESC</button>
+      </div>
+    </div>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> Coleção 001 / 2026</p>
+          <h1>Objetos para<br /><em>próximos mundos.</em></h1>
+          <p class="hero-description">Tecnologia discreta e design funcional. Criado para quem vive adiante do seu tempo.</p>
+          <a class="primary-btn" href="#catalog"><span>Explorar coleção</span><b>↗</b></a>
+        </div>
+        <div class="hero-visual" aria-label="Headphone futurista">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="hero-product">
+            <div class="headband"></div>
+            <div class="earcup left"></div>
+            <div class="earcup right"></div>
+            <div class="product-core"></div>
+          </div>
+          <div class="spec spec-a"><span>01</span><p>Som espacial</p></div>
+          <div class="spec spec-b"><span>02</span><p>Silêncio ativo</p></div>
+        </div>
+      </section>
+
+      <section class="ticker" aria-label="Benefícios">
+        <div class="ticker-track">
+          <span>ENVIO GLOBAL</span><i>✦</i><span>FRETE GRÁTIS ACIMA DE R$ 500</span><i>✦</i><span>PAGAMENTO SEGURO</span><i>✦</i><span>GARANTIA EXTENDIDA</span><i>✦</i>
+          <span>ENVIO GLOBAL</span><i>✦</i><span>FRETE GRÁTIS ACIMA DE R$ 500</span><i>✦</i><span>PAGAMENTO SEGURO</span><i>✦</i><span>GARANTIA EXTENDIDA</span><i>✦</i>
+        </div>
+      </section>
+
+      <section class="catalog" id="catalog">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span></span> Seleção essencial</p>
+            <h2>Nova geração</h2>
+          </div>
+          <div class="filters" role="group" aria-label="Filtrar produtos">
+            <button class="filter active" data-filter="all">Todos</button>
+            <button class="filter" data-filter="audio">Audio</button>
+            <button class="filter" data-filter="wear">Wearables</button>
+            <button class="filter" data-filter="tech">Tech</button>
+          </div>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+      </section>
+
+      <section class="manifesto" id="manifesto">
+        <div class="manifesto-mark">N/01</div>
+        <div class="manifesto-copy">
+          <p class="eyebrow"><span></span> Nosso manifesto</p>
+          <h2>Menos ruído.<br />Mais <em>possibilidade.</em></h2>
+          <p>Projetamos tecnologia que desaparece no ambiente e permanece na memória. Materiais honestos, experiências intuitivas e um compromisso com o que vem depois.</p>
+          <a href="#" class="text-link">Conheça a NØRTH <b>↗</b></a>
+        </div>
+      </section>
+
+      <section class="journal" id="journal">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span></span> Journal / 001</p>
+            <h2>Da próxima fronteira</h2>
+          </div>
+          <a href="#" class="text-link">Ver todas <b>↗</b></a>
+        </div>
+        <div class="journal-grid">
+          <article class="journal-card featured">
+            <div class="journal-image image-one"><span>01</span></div>
+            <p>Design <b>•</b> 8 min</p>
+            <h3>Por que o futuro precisa ser silencioso</h3>
+          </article>
+          <article class="journal-card">
+            <div class="journal-image image-two"><span>02</span></div>
+            <p>Tecnologia <b>•</b> 5 min</p>
+            <h3>O fim da tela como conhecemos</h3>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand footer-brand" href="#"><svg viewBox="0 0 38 38" aria-hidden="true"><path d="M19 2l15 8.5v17L19 36 4 27.5v-17L19 2zm0 6l-9 5.2v11.6l9 5.2 9-5.2V13.2L19 8zm0 5.5l4 2.3v6.4l-4 2.3-4-2.3v-6.4l4-2.3z"/></svg><span>NØRTH</span></a>
+      <div class="newsletter">
+        <p>Receba novidades do futuro</p>
+        <form id="newsletterForm"><input type="email" placeholder="Seu melhor e-mail" required /><button aria-label="Enviar">↗</button></form>
+      </div>
+      <div class="footer-links"><a href="#">Instagram</a><a href="#">Pinterest</a><a href="#">Contato</a></div>
+      <p class="copyright">© 2026 NØRTH SYSTEMS</p>
+    </footer>
+
+    <aside class="cart-drawer" id="cartDrawer" aria-label="Carrinho de compras" aria-hidden="true">
+      <div class="cart-header"><h2>Seu carrinho <span id="drawerCount">(0)</span></h2><button class="cart-close" aria-label="Fechar carrinho">×</button></div>
+      <div class="cart-items" id="cartItems"></div>
+      <div class="cart-footer">
+        <div><span>Total</span><strong id="cartTotal">R$ 0</strong></div>
+        <button class="checkout-btn">Finalizar compra <b>↗</b></button>
+      </div>
+    </aside>
+    <div class="overlay" id="overlay"></div>
+    <div class="toast" id="toast">Adicionado ao carrinho</div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
